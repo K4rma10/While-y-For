@@ -1,0 +1,7 @@
+# Cuenta descendente. 
+numero = int(input("Ingresa un número entero: "))
+
+
+while numero >= 0:
+    print(numero)
+    numero -= 1  # Restamos 1 en cada iteración

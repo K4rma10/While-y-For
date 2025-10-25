@@ -1,0 +1,13 @@
+# Cuenta de impares. 
+numero = int(input("Ingresa un número entero positivo: "))
+
+
+if numero > 0:
+    contador = 1  # Empezamos desde 1, el primer número impar
+
+   
+    while contador <= numero:
+        print(contador)
+        contador += 2  # Saltamos de un impar al siguiente
+else:
+    print("Por favor, ingresa un número positivo.")

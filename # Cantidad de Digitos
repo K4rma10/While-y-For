@@ -1,0 +1,14 @@
+# Cantidad de digitos. 
+numero = int(input("Ingresa un número entero positivo: "))
+
+
+if numero > 0:
+    contador = 0  # Contará los dígitos
+
+    while numero > 0:
+        numero //= 10  
+        contador += 1 
+
+    print("El número tiene", contador, "dígitos.")
+else:
+    print("Por favor, ingresa un número positivo.")
